@@ -1,1 +1,1 @@
-const key = "SECRET_123";
+const key = process.env.MY_KEY;
