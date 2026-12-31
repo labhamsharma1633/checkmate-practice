@@ -1,0 +1,1 @@
+const key = "SECRET_123";

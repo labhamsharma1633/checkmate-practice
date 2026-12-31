@@ -3,5 +3,5 @@ environment:
   packages:
     - nodejs-22
 checks:
-  hello-check:
-    cmd: node -e "console.log('Chainguard Check passed inside microVM!')"
+  secret-practice:
+    cmd: node .chainguard/check.js
